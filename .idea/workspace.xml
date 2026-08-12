@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="13d4cc5e-43d1-4fe4-9e1d-e00860df4338" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.dod.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.tbdflow.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/AGENTS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/CLAUDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/app/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/app/globals.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/app/layout.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/app/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/app/web/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/eslint.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/next.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/pnpm-lock.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/pnpm-workspace.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/postcss.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/public/file.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/public/globe.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/public/next.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/public/vercel.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/public/window.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-app/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/Dockerfile.backup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/docker-compose.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/init-scripts/init_db.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/generated/co/istad/hom/elearning/features/category/CategoryMapperImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/generated/co/istad/hom/elearning/features/course/CourseMapperImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/generated/co/istad/hom/elearning/features/student/StudentProfileMapperImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/ElearningA01M1Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/config/auditing/BasedEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/config/auditing/JpaEntityAuditorAware.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/config/props/KeycloakAdminClientProps.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/exception/AppGlobalException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/exception/ErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/exception/FiledErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/auth/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/auth/AuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/auth/AuthServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/auth/RoleEnum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/auth/dto/GenderOptions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/auth/dto/RegisterRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/auth/dto/RegisterResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/Category.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/CategoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/CategoryMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/CategoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/CategoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/CategoryServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/dto/CategoryRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/category/dto/CategoryResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/comment/Comment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/Course.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/CourseController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/CourseMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/CourseRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/CourseService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/CourseServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/dto/CourseResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/course/dto/CreateCourseRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/enrollment/Enrollment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/instructor/InstructorProfile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/instructor/InstructorProfileController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/StudentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/StudentProfile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/StudentProfileMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/StudentProfileRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/StudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/StudentServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/dto/StudentProfileResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/student/dto/UpdateStudentProfileRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/features/video/Video.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/security/AuthUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/security/KeycloakAdminClientConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/java/co/istad/hom/elearning/security/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/resources/META-INF/jpa-named-queries.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/main/resources/application.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/elearning-service/src/test/java/co/istad/hom/elearning/ElearningA01M1ApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/src/main/java/co/istad/chhaya/gatewaybff/GatewayBffApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/src/main/java/co/istad/chhaya/gatewaybff/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/src/main/resources/application.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-bff/src/test/java/co/istad/chhaya/gatewaybff/GatewayBffApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$/elearning-service">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3HnghXRYcDR4XStx2ND3XrO9yVK" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHELLCHECK.PATH": "/Users/leanghomhuort/Library/Application Support/JetBrains/IntelliJIdea2025.3/plugins/Shell Script/shellcheck",
+    "Spring Boot.ElearningA01M1Application.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/leanghomhuort/Desktop/elearning-a1m1-platform-main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "pnpm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="ElearningA01M1Application" value="FAILED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="ElearningA01M1Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="elearning-service.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.hom.elearning.ElearningA01M1Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="13d4cc5e-43d1-4fe4-9e1d-e00860df4338" name="Changes" comment="" />
+      <created>1786509366195</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786509366195</updated>
+      <workItem from="1786509367242" duration="432000" />
+      <workItem from="1786509813297" duration="24000" />
+      <workItem from="1786509851273" duration="197000" />
+      <workItem from="1786510051645" duration="4000" />
+      <workItem from="1786510069039" duration="327000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
